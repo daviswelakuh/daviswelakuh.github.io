@@ -1,258 +1,412 @@
 {
   "basics": {
     "name": "Davis M. Welakuh",
-    "label": "Researcher and HPC Applications Engineer",
-    "image": "",
-    "email": "davis.welakuh.research@gmail.com",
-    "phone": "On request",
+    "label": "Theoretical and computational quantum physicist | HPC Application Engineer",
+    "email": "daviswelakuh@gmail.com",
     "url": "https://daviswelakuh.github.io/",
-    "highlights": "A highly skilled High-Performance Computing (HPC) Applications Engineer with focus on computational physics and chemistry software. Extensive experience in developing, optimizing, profiling, and scaling applications for large-scale HPC and AI systems.",
-    "location": {
-      "address": "461 5th Ave",
-      "postalCode": "NY 10017",
-      "city": "New York",
-      "countryCode": "US",
-      "region": "New York"
-    },
+    "highlights": "Theoretical and computational quantum physicist and HPC Application Engineer working across computational physics, computational chemistry, quantum optics, condensed matter physics, nonlinear optics, and quantum entanglement. Experienced in developing, profiling, optimizing, and scaling scientific software for large-scale HPC and AI systems.",
     "profiles": [
       {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
+        "network": "LinkedIn",
+        "username": "davis-welakuh-10a5b928",
+        "url": "https://www.linkedin.com/in/davis-welakuh-10a5b928"
+      },
+      {
+        "network": "Website",
+        "username": "daviswelakuh",
+        "url": "https://daviswelakuh.github.io/"
       }
     ]
   },
   "work": [
     {
-      "name": "Hewlett Packard Enterprise, NY, USA",
+      "name": "Hewlett Packard Enterprise, New York, NY, USA",
       "location": "New York, USA",
-      "position": "Senior HPC Application Engineer: Computational Physics and Chemistry",
-      "url": "https://hpe.com",
-      "startDate": "2024-02-05",
+      "position": "Senior HPC Application Engineer: Computational Physics & Chemistry",
+      "url": "https://www.hpe.com/",
+      "startDate": "2024-02-01",
       "endDate": "Present",
-      "highlights": ["Develop and optimize HPC applications for computational physics/chemistry simulations on multi-core CPU and GPU-based systems, improving performance of HPC applications.", "Collaborate with scientific researchers to profile and identify bottlenecks in large-scale computational physics/chemistry applications, optimizing memory usage and reducing computational times.", "Perform system-level tuning, benchmarking, and performance evaluations on national supercomputing clusters such as Frontier and NERSC."]
+      "highlights": [
+        "Develop, profile, and optimize HPC applications for computational physics and chemistry simulations on multi-core CPU and GPU systems, improving application performance by more than 30%.",
+        "Collaborate with scientific researchers to identify bottlenecks in large-scale applications, optimize memory use, and reduce computational time.",
+        "Perform system-level tuning, benchmarking, and performance evaluation on national supercomputing clusters including Frontier and NERSC."
+      ]
     },
     {
-      "name": "New York University, New York NY, USA",
+      "name": "New York University, Simons Center for Computational Physical Chemistry, New York, NY, USA",
       "location": "New York, USA",
       "position": "Postdoctoral Research Fellow",
       "url": "https://wp.nyu.edu/sccpc/",
       "startDate": "2023-07-01",
       "endDate": "2024-01-31",
-      "highlights": ["Conducting theoretical and computational research in areas of quantum system engineering and nonlinear frequency generation for applications in quantum information processing protocols and nanoscale sources of extreme ultraviolet light.", "Collaborating with other scientist (theorist and experimentalist) providing expertise in areas of physical system modeling, quantum system engineering, Big Data and statistical analysis.", "Scientific peer review work in top scientific journals.", "Active developer and maintainer of my Python-based scientific software, LIBQED."]
+      "highlights": [
+        "Conducted theoretical and computational research in quantum system engineering and nonlinear frequency generation.",
+        "Collaborated with theorists and experimentalists on physical-system modeling, quantum system engineering, and statistical analysis.",
+        "Contributed scientific peer review and maintained Python-based scientific software."
+      ]
     },
     {
-      "name": "University of California, Los Angeles CA, USA.",
+      "name": "University of California, Los Angeles, Department of Chemistry and Biochemistry, Los Angeles, CA, USA",
       "location": "California, USA",
       "position": "Postdoctoral Research Scholar",
       "url": "https://www.chemistry.ucla.edu/",
       "startDate": "2022-07-01",
-      "endDate": "2023-07-30",
-      "highlights": ["Conducting theoretical and computational research in areas of quantum system engineering and nonlinear frequency generation for applications in quantum information processing protocols and nanoscale sources of extreme ultraviolet light.", "Collaborating with other scientist (theorist and experimentalist) providing expertise in areas of physical system modeling, quantum system engineering, Big Data and statistical analysis.", "Scientific peer review work in top scientific journals.", "Active developer and maintainer of my Python-based scientific software, LIBQED."]
+      "endDate": "2023-06-30",
+      "highlights": [
+        "Conducted theoretical and computational research on strongly coupled light-matter systems, nonlinear optics, quantum entanglement, and molecular quantum electrodynamics.",
+        "Collaborated with theorists and experimentalists on physical-system modeling and quantum system engineering.",
+        "Developed and maintained scientific software for coupled matter-photon simulations."
+      ]
     },
     {
-      "name": "Harvard Univeristy, Cambridge MA, USA.",
+      "name": "Harvard University, John A. Paulson School of Engineering and Applied Sciences, Cambridge, MA, USA",
       "location": "Massachusetts, USA",
       "position": "Postdoctoral Research Scholar",
       "url": "https://seas.harvard.edu/",
-      "startDate": "2021-06-15",
-      "endDate": "2023-07-30",
-      "highlights": ["Conducting theoretical and computational research in areas of quantum system engineering and nonlinear frequency generation for applications in quantum information processing protocols and nanoscale sources of extreme ultraviolet light.", "Collaborating with other scientist (theorist and experimentalist) providing expertise in areas of physical system modeling, quantum system engineering, Big Data and statistical analysis.", "Scientific peer review work in top scientific journals.", "Active developer and maintainer of my Python-based scientific software, LIBQED."]
+      "startDate": "2021-06-01",
+      "endDate": "2023-06-30",
+      "highlights": [
+        "Conducted theoretical and computational research in quantum electrodynamics, quantum optics, nonlinear optics, and quantum information.",
+        "Developed first-principles methods for strongly coupled matter-photon systems and worked with collaborators across theory and experiment.",
+        "Contributed to scientific software development and peer review."
+      ]
     },
     {
-      "name": "Max Planck Institute for the Structure and Dynamics of Matter, Hamburg, Germany.",
+      "name": "Max Planck Institute for the Structure and Dynamics of Matter, Hamburg, Germany",
       "location": "Hamburg, Germany",
-      "position": "Doctoral Research Scholar",
+      "position": "Doctoral Research Fellow (IMPRS-UFAST)",
       "url": "https://www.mpsd.mpg.de/en",
-      "startDate": "2016-09-15",
+      "startDate": "2016-09-01",
       "endDate": "2021-05-31",
-      "highlights": ["Conducted theoretical and computational research on controling or modifying properties of matter interacting strongly with photons within quantum electrodynamics environment using first-principles methods.", "Extended well-known linear-response Casida and Sternheimer methods for calculating matter properties within time-dependent density-functional theory formalism (DFT) to quantum electrodynamical density-functional theory (QEDFT) that treats strongly coupled matter-photon systems.", "Contributed to the programming and development of the open-source scientific software octopus, in a collaborative team environment.", "Developed my own Python-based multi-purpose computational software known as LIBQED, to investigate the exact properties of strongly coupled matter-photon systems."]
-    }      
+      "highlights": [
+        "Developed first-principles methods for strongly coupled matter-photon systems within quantum electrodynamics.",
+        "Extended linear-response methods for time-dependent density-functional theory to quantum-electrodynamical density-functional theory.",
+        "Contributed to the open-source Octopus software and developed LIBQED for exact matter-photon calculations."
+      ]
+    }
   ],
   "education": [
     {
-      "institution": "Universitat Hamburg",
+      "institution": "Universität Hamburg and Max Planck Institute for the Structure and Dynamics of Matter",
       "location": "Hamburg, Germany",
       "url": "https://www.uni-hamburg.de/",
-      "area": "Theoretical Physics",
-      "studyType": "Doctor of Philosophy (PhD)",
-      "startDate": "2016-09-15",
-      "endDate": "2021-06-08"
+      "area": "Theoretical Physics. Thesis: Ab initio Strong Light-Matter Theoretical Framework for Phenomena in Non-relativistic Quantum Electrodynamics.",
+      "studyType": "Doctor of Philosophy (Ph.D.)",
+      "startDate": "2016-09-01",
+      "endDate": "2021-06-01"
     },
     {
       "institution": "University of Buea",
-      "location": "Buea, Cameroon",
-      "url": "https://www.ubua.cm/",
-      "area": "Theoretical Physics",
-      "studyType": "Master of Science (M.Sc.)",
+      "location": "South-West Region, Cameroon",
+      "url": "https://www.ubuea.cm/",
+      "area": "Physics. Thesis: Trapping, storage and retrieval of single-photon solitons in the quantum states of collective atomic excitations.",
+      "studyType": "Master of Science (M.Sc.), First Class Honors",
       "startDate": "2013-10-01",
-      "endDate": "2015-07-29"
+      "endDate": "2015-07-01"
     },
     {
       "institution": "University of Buea",
-      "location": "Buea, Cameroon",
-      "url": "https://www.ubua.cm/",
-      "area": "Theoretical Physics",
+      "location": "South-West Region, Cameroon",
+      "url": "https://www.ubuea.cm/",
+      "area": "Physics with a minor in Computer Sciences. Thesis: Solitons and modulation instability in optical fibers.",
       "studyType": "Bachelor of Science (B.Sc.)",
       "startDate": "2010-10-01",
-      "endDate": "2013-07-29"
-    }        
+      "endDate": "2013-07-01"
+    }
   ],
   "awards": [
     {
-      "title": "Simons Postdoctoral Fellowship for Computational Physical Chemistry.",
+      "title": "Simons Postdoctoral Fellowship for Computational Physical Chemistry",
       "date": "2023-07-01",
-      "awarder": "Simons Center for Computational Physical Chemistry",
+      "awarder": "Simons Center for Computational Physical Chemistry, New York University",
       "url": "https://wp.nyu.edu/sccpc/"
     },
     {
-      "title": "Doctoral Fellowship at the International Max Planck Research School for Ultrafast Imaging and Structural Dynamics (IMPRS-UFAST).",
-      "date": "2016-09-15",
-      "awarder": "IMPRS-UFAST",
+      "title": "Doctoral Fellowship, International Max Planck Research School for Ultrafast Imaging and Structural Dynamics (IMPRS-UFAST)",
+      "date": "2016-09-01",
+      "awarder": "Max Planck Institute for the Structure and Dynamics of Matter",
       "url": "https://www.mpsd.mpg.de/imprs"
     },
     {
-      "title": "Best graduating Master of Science in Physics Student",
-      "date": "2015-07-29",
-      "awarder": "University of Buea",
-      "url": "https://www.ubuea.cm"
+      "title": "Best graduating M.Sc. Physics student, First Class Honors",
+      "date": "2015-07-01",
+      "awarder": "University of Buea, Cameroon",
+      "url": "https://www.ubuea.cm/"
     },
     {
       "title": "Presidential Grant of Excellence",
-      "startDate": "2010-07-31",
-      "endDate": "2015-07-31",
-      "awarder": "University of Buea",
-      "url": "https://www.ubuea.cm"
-    }       
-  ],
-  "certificates": [
-    {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-location-dot"
-    },
-    {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-tag"
-    },
-    {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-envelope"
-    },
-    {
-      "name": "Quantum Cryptography",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-hashtag"
-    },
-    {
-      "name": "Quantum Communication",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-calendar"
-    },
-    {
-      "name": "Quantum Teleportation",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-clipboard-check"
-    }
-  ],
-  "publications": [
-    {
-      "name": "Zur Elektrody/namik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
-    },
-    {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
-    },
-    {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "date": "2011-01-01",
+      "awarder": "University of Buea, Cameroon",
+      "url": "https://www.ubuea.cm/"
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
+      "name": "Programming & HPC",
+      "icon": "fa-solid fa-code",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "C/C++",
+        "Fortran",
+        "Python",
+        "MATLAB",
+        "OpenMP",
+        "OpenMPI",
+        "CUDA",
+        "HIP",
+        "Bash",
+        "SLURM",
+        "PBS",
+        "SGE"
+      ]
+    },
+    {
+      "name": "Compilers",
+      "icon": "fa-solid fa-gears",
+      "keywords": [
+        "GNU",
+        "Intel / Intel oneAPI",
+        "AOCC",
+        "NVCC",
+        "Cray"
+      ]
+    },
+    {
+      "name": "Development tools",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "keywords": [
+        "CMake / Make",
+        "Git",
+        "EasyBuild",
+        "Spack",
+        "Vi / Vim"
+      ]
+    },
+    {
+      "name": "Numerical libraries",
+      "icon": "fa-solid fa-calculator",
+      "keywords": [
+        "BLAS",
+        "LAPACK",
+        "ScaLAPACK",
+        "FFTW",
+        "NetCDF",
+        "HDF5"
+      ]
+    },
+    {
+      "name": "HPC applications",
+      "icon": "fa-solid fa-server",
+      "keywords": [
+        "NAMD",
+        "GROMACS",
+        "LAMMPS",
+        "AMBER",
+        "NWChem",
+        "CP2K",
+        "MILC",
+        "VASP",
+        "Quantum ESPRESSO",
+        "Gaussian",
+        "Octopus"
+      ]
+    },
+    {
+      "name": "Operating systems",
+      "icon": "fa-solid fa-desktop",
+      "keywords": [
+        "Linux",
+        "Unix",
+        "Windows",
+        "macOS"
+      ]
+    },
+    {
+      "name": "Markup and visualization",
+      "icon": "fa-solid fa-chart-line",
+      "keywords": [
+        "LaTeX",
+        "Markdown",
+        "TikZ",
+        "gnuplot",
+        "Matplotlib",
+        "GIMP",
+        "Inkscape",
+        "EdrawMax"
+      ]
+    },
+    {
+      "name": "Research areas",
+      "icon": "fa-solid fa-atom",
+      "keywords": [
+        "Quantum electrodynamics",
+        "Quantum optics",
+        "Computational physics",
+        "Computational chemistry",
+        "Condensed matter physics",
+        "Nonlinear optics",
+        "Quantum entanglement"
       ]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
-      "icon": ""
+      "language": "English",
+      "fluency": "Native"
     },
     {
-      "language": "English",
-      "fluency": "Fluent",
-      "icon": ""
+      "language": "French",
+      "fluency": "Professional working proficiency"
+    },
+    {
+      "language": "German",
+      "fluency": "Working proficiency"
     }
   ],
   "interests": [
     {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
+      "name": "Research interests",
+      "icon": "fa-solid fa-atom",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Strong light-matter coupling",
+        "Polaritonic chemistry",
+        "Quantum-electrodynamical density-functional theory",
+        "Nonlinear optics",
+        "Quantum entanglement",
+        "HPC and scientific software"
       ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Multimode equilibrium approximations in light-matter systems from weak to strong coupling",
+      "publisher": "Physical Review Research 8, 043176 (2026)",
+      "releaseDate": "2026-11-19",
+      "url": "https://doi.org/10.1103/ttkl-xcgk",
+      "summary": "Multimode equilibrium approximations for light-matter systems across weak and strong coupling."
+    },
+    {
+      "name": "Nonperturbative mass renormalization effects in nonrelativistic quantum electrodynamics",
+      "publisher": "Physical Review Research 7, 013093 (2025)",
+      "releaseDate": "2025-01-01",
+      "url": "https://doi.org/10.1103/PhysRevResearch.7.013093",
+      "summary": "Nonperturbative mass renormalization effects in nonrelativistic quantum electrodynamics."
+    },
+    {
+      "name": "Terahertz chiral photonic-crystal cavities for Dirac gap engineering in graphene",
+      "publisher": "Nature Communications 16, 5270 (2025)",
+      "releaseDate": "2025-06-01",
+      "url": "https://doi.org/10.1038/s41467-025-60335-x",
+      "summary": "Chiral photonic-crystal cavities for engineering Dirac gaps in graphene."
+    },
+    {
+      "name": "Nonlinear optical processes in centrosymmetric systems by cavity-induced symmetry breaking",
+      "publisher": "ACS Photonics 11, 369–377 (2024)",
+      "releaseDate": "2024-01-02",
+      "url": "https://doi.org/10.1021/acsphotonics.2c01933",
+      "summary": "Cavity-induced symmetry breaking enables nonlinear optical processes in centrosymmetric systems."
+    },
+    {
+      "name": "Cavity-mediated molecular entanglement and generation of non-classical states of light",
+      "publisher": "The Journal of Physical Chemistry A 128, 799–806 (2024)",
+      "releaseDate": "2024-01-04",
+      "url": "https://doi.org/10.1021/acs.jpca.3c05779",
+      "summary": "Strong cavity coupling generates molecular vibrational entanglement and nonclassical light."
+    },
+    {
+      "name": "Many-body excited states with a contracted quantum eigensolver",
+      "publisher": "Journal of Chemical Theory and Computation 20, 3580–3589 (2024)",
+      "releaseDate": "2024-05-01",
+      "url": "https://doi.org/10.1021/acs.jctc.4c00030",
+      "summary": "A contracted quantum eigensolver for many-body excited states."
+    },
+    {
+      "name": "Tunable nonlinearity and efficient harmonic generation from a strongly coupled light-matter system",
+      "publisher": "ACS Photonics 10, 383–393 (2023)",
+      "releaseDate": "2023-01-02",
+      "url": "https://doi.org/10.1021/acsphotonics.2c00966",
+      "summary": "Tunable nonlinear response and efficient harmonic generation under strong coupling."
+    },
+    {
+      "name": "Frequency-dependent Sternheimer linear-response formalism for strongly coupled light-matter systems",
+      "publisher": "Journal of Chemical Theory and Computation 18, 4354–4365 (2022)",
+      "releaseDate": "2022-06-08",
+      "url": "https://doi.org/10.1021/acs.jctc.2c00076",
+      "summary": "A frequency-dependent Sternheimer method for response calculations in coupled matter-photon systems."
+    },
+    {
+      "name": "Transition from Lorentz to Fano spectral line shapes in non-relativistic quantum electrodynamics",
+      "publisher": "ACS Photonics 9, 2946–2955 (2022)",
+      "releaseDate": "2022-08-09",
+      "url": "https://doi.org/10.1021/acsphotonics.2c00256",
+      "summary": "Cavity quantum electrodynamics can drive a transition between Lorentz and Fano spectral line shapes."
+    },
+    {
+      "name": "Down-conversion processes in ab-initio non-relativistic quantum electrodynamics",
+      "publisher": "Physical Review Research 3, 033067 (2021)",
+      "releaseDate": "2021-07-01",
+      "url": "https://doi.org/10.1103/PhysRevResearch.3.033067",
+      "summary": "Ab initio down-conversion processes in nonrelativistic quantum electrodynamics."
+    },
+    {
+      "name": "Light-matter response in nonrelativistic quantum electrodynamics",
+      "publisher": "ACS Photonics 6, 2757–2778 (2019)",
+      "releaseDate": "2019-10-01",
+      "url": "https://doi.org/10.1021/acsphotonics.9b00768",
+      "summary": "A framework for calculating light-matter response within nonrelativistic quantum electrodynamics."
+    },
+    {
+      "name": "Light-matter interaction in the long-wavelength limit: No ground-state without dipole self-energy",
+      "publisher": "Journal of Physics B: Atomic, Molecular and Optical Physics 51, 034005 (2018)",
+      "releaseDate": "2018-01-01",
+      "url": "https://doi.org/10.1088/1361-6455/aa9c99",
+      "summary": "The dipole self-energy is essential for a bounded long-wavelength light-matter Hamiltonian."
+    },
+    {
+      "name": "Storage and retrieval of time-entangled soliton trains in a three-level atom system coupled to an optical cavity",
+      "publisher": "Optics Communications, 27–33 (2017)",
+      "releaseDate": "2017-11-01",
+      "url": "https://doi.org/10.1016/j.optcom.2017.06.082",
+      "summary": "Storage and retrieval of time-entangled soliton trains in an atom-cavity system."
+    },
+    {
+      "name": "Soliton trains induced by adaptive shaping with periodic traps in four-level ultracold atom systems",
+      "publisher": "Communications in Theoretical Physics 67, 667 (2017)",
+      "releaseDate": "2017-06-01",
+      "url": "https://doi.org/10.1088/0253-6102/67/6/667",
+      "summary": "Adaptive periodic trapping for shaping soliton trains in ultracold atom systems."
+    }
+  ],
+  "teaching": [
+    {
+      "title": "Teaching assistant",
+      "institution": "University of Buea, Cameroon",
+      "year": "2014–2016",
+      "description": [
+        "PHY 308: Quantum Mechanics I",
+        "PHY 410: Quantum Mechanics II",
+        "PHY 306: Mathematical Methods of Physics I",
+        "Developed class materials, led discussions, supervised computational work, graded assignments, and met with students individually."
+      ]
+    },
+    {
+      "title": "Mentorship",
+      "institution": "Department of Physics, University of Buea, Cameroon",
+      "year": "2015–2016",
+      "description": [
+        "Mentored two undergraduate students and one graduate student."
+      ]
+    }
+  ],
+  "refereeing": [
+    {
+      "name": "Scientific journal referee",
+      "reference": "Nature Communications and PLOS One"
     }
   ],
   "references": [
     {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    },
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    }
-  ],
-  "projects": [
-    {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01",
-      "url": "https://example.com"
+      "name": "References",
+      "reference": "Available on request"
     }
   ]
 }

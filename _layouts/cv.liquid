@@ -88,7 +88,13 @@ layout: default
           {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>
+            {% assign section_title = data[0] | capitalize %}
+            {% if data[0] == 'teaching' %}
+              {% assign section_title = 'Teaching & Mentorship' %}
+            {% elsif data[0] == 'refereeing' %}
+              {% assign section_title = 'Referee Activities' %}
+            {% endif %}
+            <h3 class="card-title font-weight-medium">{{ section_title }}</h3>
             <div>
               {% case data[0] %}
                 {% when 'basics' %}
@@ -115,6 +121,10 @@ layout: default
                   {% include resume/certificates.liquid %}
                 {% when 'references' %}
                   {% include resume/references.liquid %}
+                {% when 'teaching' %}
+                  {% include resume/teaching.liquid %}
+                {% when 'refereeing' %}
+                  {% include resume/refereeing.liquid %}
                 {% else %}
 
               {% endcase %}

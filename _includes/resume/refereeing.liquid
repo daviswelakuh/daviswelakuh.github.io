@@ -1,0 +1,8 @@
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for content in data[1] %}
+    <li class="list-group-item">
+      <h6 class="title font-weight-bold">{{ content.name }}</h6>
+      <p>{{ content.reference }}</p>
+    </li>
+  {% endfor %}
+</ul>
