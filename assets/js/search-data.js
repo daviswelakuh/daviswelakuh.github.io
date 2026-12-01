@@ -428,11 +428,16 @@ ninja.data = [{
           description: "An extension of density-functional theory that solves practical QED problems.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-strong-light-matter-interaction-in-chemistry-and-nonlinear-optics",
-          title: 'Strong light-matter interaction in chemistry and nonlinear optics',
-          description: "Cavity control of molecular properties, nonlinear optical response, and quantum light.",
+            },},{id: "projects-polaritonic-chemistry",
+          title: 'Polaritonic chemistry',
+          description: "Cavity control of molecular spectra, quantum correlations, and equilibrium properties.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
+            },},{id: "projects-cavity-enhanced-nonlinear-optics",
+          title: 'Cavity-enhanced nonlinear optics',
+          description: "Strong coupling, symmetry breaking, and enhanced photon conversion.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_project/";
             },},{
         id: 'social-email',
         title: 'email',
