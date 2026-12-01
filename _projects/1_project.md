@@ -1,6 +1,6 @@
 ---
 layout: page
-title: QEDFT
+title: Method and software development
 description: An extension of density-functional theory that solves practical QED problems.
 img: assets/img/QEDFT_MKS.png
 importance: 1
