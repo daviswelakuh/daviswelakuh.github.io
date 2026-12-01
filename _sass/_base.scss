@@ -879,12 +879,11 @@ footer.sticky-bottom {
 
 // Bracketed publication numbers restart with each year.
 .publications-numbered ol.bibliography {
-  counter-reset: publication;
   padding-left: 2.5rem;
 
   > li {
     position: relative;
-    counter-increment: publication;
+    counter-increment: publication -1;
 
     &::before {
       content: "[" counter(publication) "]";

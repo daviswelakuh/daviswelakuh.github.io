@@ -7,14 +7,19 @@ nav: true
 nav_order: 3
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
 {% include bib_search.liquid %}
 
-<div class="publications publications-numbered">
+{% capture publication_count %}{% bibliography_count --query @article[author ~= Welakuh] %}{% endcapture %}
+<div class="publications publications-numbered" style="counter-reset: publication {{ publication_count | plus: 1 }};">
 
-{% bibliography --query @*[author ~= Welakuh] %}
+{% bibliography --query @article[author ~= Welakuh] %}
+
+</div>
+
+## Doctoral thesis
+
+<div class="publications">
+
+{% bibliography --query @phdthesis[author ~= Welakuh] %}
 
 </div>
