@@ -13,8 +13,8 @@ nav_order: 3
 
 {% include bib_search.liquid %}
 
-<div class="publications">
+<div class="publications publications-numbered">
 
-{% bibliography %}
+{% bibliography --query @*[author ~= Welakuh] %}
 
 </div>

@@ -877,6 +877,18 @@ footer.sticky-bottom {
   }
 }
 
+// Bracketed publication numbers restart with each year.
+.publications-numbered ol.bibliography {
+  list-style-type: decimal;
+  padding-left: 2.5rem;
+
+  > li::marker {
+    content: "[" counter(list-item) "] ";
+    color: var(--global-text-color);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
 // Rouge Color Customization
 figure.highlight {
   margin: 0 0 1rem;
