@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "Available for personal teaching lessons. Referrals welcome -- feel free to contact me.",
+          description: "Advanced physics instruction, scientific computing workshops, and HPC consulting.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
