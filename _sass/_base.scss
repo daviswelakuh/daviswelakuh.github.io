@@ -879,13 +879,23 @@ footer.sticky-bottom {
 
 // Bracketed publication numbers restart with each year.
 .publications-numbered ol.bibliography {
-  list-style-type: decimal;
+  counter-reset: publication;
   padding-left: 2.5rem;
 
-  > li::marker {
-    content: "[" counter(list-item) "] ";
-    color: var(--global-text-color);
-    font-variant-numeric: tabular-nums;
+  > li {
+    position: relative;
+    counter-increment: publication;
+
+    &::before {
+      content: "[" counter(publication) "]";
+      position: absolute;
+      top: 0;
+      left: -2.5rem;
+      width: 2rem;
+      text-align: right;
+      color: var(--global-text-color);
+      font-variant-numeric: tabular-nums;
+    }
   }
 }
 
