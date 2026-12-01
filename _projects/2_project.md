@@ -2,7 +2,7 @@
 layout: page
 title: Strong light-matter interaction in chemistry and nonlinear optics
 description: Cavity control of molecular properties, nonlinear optical response, and quantum light.
-img: assets/img/publication_preview/coherent_to_nonclassical.gif
+img: assets/img/strong_light_matter_cover.png
 importance: 2
 category: work
 related_publications: true
