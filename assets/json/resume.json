@@ -278,6 +278,13 @@
   ],
   "publications": [
     {
+      "name": "Characterizing Reaction Types through Linear Free-Energy Relationships in Cavities",
+      "publisher": "arXiv:2610.40402 [physics.chem-ph] (2026)",
+      "releaseDate": "2026-10-29",
+      "url": "https://arxiv.org/abs/2610.40402",
+      "summary": "Extends nonempirical linear free-energy relationships to cavity-modified reactions and classifies four reaction types governed by permanent-dipole and polarizability responses."
+    },
+    {
       "name": "Multimode equilibrium approximations in light-matter systems from weak to strong coupling",
       "publisher": "Physical Review Research 8, 043176 (2026)",
       "releaseDate": "2026-11-19",
