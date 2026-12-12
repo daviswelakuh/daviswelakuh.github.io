@@ -36,6 +36,3 @@ I am an active developer of [Octopus](https://octopus-code.org/), an open-source
 
 In my HPC role, I develop, profile, benchmark, and optimize scientific applications on large CPU and GPU systems. I work across MPI and OpenMP parallelism, CUDA and HIP acceleration, memory and communication optimization, and performance analysis for production workloads. I have delivered performance improvements exceeding 30% and worked with national-scale systems including Frontier and NERSC.
 
-My technical toolkit includes C/C++, Fortran, Python, MATLAB, Mathematica, Bash, Git, CMake, Make, EasyBuild, Spack, SLURM, PBS, OpenMP, OpenMPI, CUDA, HIP, BLAS, LAPACK, ScaLAPACK, FFTW, NetCDF, and HDF5. I routinely work with GROMACS, NAMD, LAMMPS, AMBER, NWChem, CP2K, MILC, VASP, Quantum ESPRESSO, Gaussian, and Octopus.
-
-I have authored or co-authored more than 14 scientific publications and have held research appointments at Harvard University, UCLA, NYU, and the Max Planck Institute for the Structure and Dynamics of Matter. My goal is to build theory and software that make challenging quantum simulations practical on the largest computing systems.
